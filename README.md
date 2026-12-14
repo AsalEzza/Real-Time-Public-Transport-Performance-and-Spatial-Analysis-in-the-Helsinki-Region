@@ -48,18 +48,19 @@ delay field (`dl`) to a median difference of +1 s and a mean absolute difference
  
 ### Interactive maps
  
-Open the HTML files in `outputs/maps/` in a browser (GitHub does not render HTML files; to
-view them online, enable GitHub Pages for this repository and link them here).
+Click a map to open it in your browser (hosted with GitHub Pages). Every map has a layer
+switcher in the top right for the background (CARTO light/dark, Esri street/satellite), the
+bus and tram layers, and an optional overlay of the GTFS route network.
  
 | Map | Shows |
 |---|---|
-| `q1_density_map.html` | Bus and tram observation density (switchable layers) |
-| `q2_speed_map.html` | Median moving speed per 250 m cell |
-| `q3_slowdown_hotspots.html` | Candidate slowdown cells, sized and coloured by share of slow observations |
-| `q5_stop_adherence.html` | Median lateness at each stop (blue early, red late) |
+| [Observation density](https://asalezza.github.io/Real-Time-Public-Transport-Performance-and-Spatial-Analysis-in-the-Helsinki-Region/output/maps/q1_density_map.html) | Bus and tram observation density (switchable layers) |
+| [Speed map](https://asalezza.github.io/Real-Time-Public-Transport-Performance-and-Spatial-Analysis-in-the-Helsinki-Region/output/maps/q2_speed_map.html) | Median moving speed per 250 m cell |
+| [Slowdown candidates](https://asalezza.github.io/Real-Time-Public-Transport-Performance-and-Spatial-Analysis-in-the-Helsinki-Region/output/maps/q3_slowdown_hotspots.html) | Cells sized and coloured by share of slow observations; click a circle for details |
+| [Stop adherence](https://asalezza.github.io/Real-Time-Public-Transport-Performance-and-Spatial-Analysis-in-the-Helsinki-Region/output/maps/q5_stop_adherence.html) | Median lateness at each stop (blue early, red late) |
  
-Every map has a layer switcher with CARTO light/dark and Esri street/satellite backgrounds,
-plus an optional overlay of the GTFS route network.
+The same files are in [`output/maps/`](output/maps/) if you prefer to download and open
+them locally.
  
 ---
  
@@ -237,7 +238,7 @@ the notebook's configuration cell.
 ├── hsl_analysis.py         same code as a script
 ├── requirements.txt
 ├── docs/figures/           figures used in this README
-└── outputs/                generated results (maps, tables, figures)
+└── output/                 generated results (maps, tables, figures)
 ```
  
 ---
@@ -271,7 +272,7 @@ the notebook's configuration cell.
  
 ## Author
  
-**Asal Ezzattalab** · [asal.ezzattalab@aalto.fi](mailto:asal.ezzattalab@aalto.fi)
+**Asal Ezzattalab** · [GitHub: asalezza](https://github.com/asalezza) · [asal.ezzattalab@aalto.fi](mailto:asal.ezzattalab@aalto.fi)
  
 Data © HSL Helsinki Region Transport. Map tiles © CARTO, © OpenStreetMap contributors,
 © Esri.
